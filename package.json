@@ -1,0 +1,55 @@
+{
+    "name": "privacy-timeguard",
+    "version": "1.0.0",
+    "description": "Prevent accidental API calls outside allowed time windows (office hours, maintenance windows, etc.)",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "lint": "eslint src --ext .ts",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "time-guard",
+        "time-window",
+        "api-guard",
+        "office-hours",
+        "maintenance-window",
+        "time-based",
+        "timezone",
+        "cron",
+        "scheduler",
+        "rate-limit"
+    ],
+    "author": "pratiksnaik5",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/pratiksnaik5/privacy-timeguard.git"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.0",
+        "tsup": "^8.0.1",
+        "typescript": "^5.3.3",
+        "vitest": "^1.0.4"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "sideEffects": false
+}

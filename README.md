@@ -264,7 +264,7 @@ Contributions welcome! Please open an issue or PR.
 
 ## 📄 License
 
-MIT © [Your Name]
+MIT © Pratik Naik
 
 ---
 
@@ -288,4 +288,4 @@ Perfect for:
 
 ---
 
-**Made with ❤️ for developers who care about operational safety**
+**Made with ❤️ by Pratik Naik, developer who cares about operational safety and building tools that prevent 3 AM production incidents**
